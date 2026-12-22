@@ -97,7 +97,7 @@ Two locked results, zero collapse results: capped k=3 raises F with census held 
 
 Female template: FlyWire 139,255 neurons, whole brain, no VNC (Dorkenwald et al., Nature 2024, doi 10.1038/s41586-024-07558-y). Male template: MaleCNS 166,691 neurons, brain plus ventral nerve cord (Berg et al., Cell 189:5504-5526, 2026-09-03, doi 10.1016/j.cell.2026.08.015). The tree locks 166,691. Female locomotion and copulation-motor scores are closed-form overlays on that brain map. vpoDN and song CPG names in the G2P map are circuit labels for those scalars.
 
-Original `fly_vial` code is MIT. MaleCNS is CC BY 4.0. A citation file (`CITATION.cff`) lives on the tree. Artifact DOI is empty until a Zenodo (or other) deposit exists. Do not invent a DOI.
+Original `fly_vial` code is MITNC-1.0. MaleCNS is CC BY 4.0. A citation file (`CITATION.cff`) lives on the tree. Artifact DOI is empty until a Zenodo (or other) deposit exists. Do not invent a DOI.
 
 This note does not fold the vampire trees. Those questions live in [vial_vampire_writeup](https://github.com/martialsystems/vial_vampire_writeup) and halt at 0 of 3 on bite share and mosquito theft. The closed-vial block on the index gist states the same template rule for the whole arm.
 

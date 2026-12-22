@@ -1,6 +1,6 @@
 # Agent notes: fly_vial_writeup
 
-MIT. This git is a note, not a finding tree.
+MITNC-1.0. This git is a note, not a finding tree.
 
 Do not restamp fly_vial `@e2e22b7` or F = 0.524 / 0.034.
 
